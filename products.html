@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ElectroShop - Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <h1 class="logo">ElectroShop</h1>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container product-page">
+      <aside class="sidebar">
+        <h2>Categories</h2>
+        <ul class="category-list">
+          <li><button class="category-btn active" data-category="all">All</button></li>
+          <li><button class="category-btn" data-category="smartphones">Smartphones</button></li>
+          <li><button class="category-btn" data-category="laptops">Laptops</button></li>
+          <li><button class="category-btn" data-category="headphones">Headphones</button></li>
+        </ul>
+      </aside>
+
+      <section class="product-grid-container">
+        <div id="product-grid" class="product-grid">
+          <!-- Products rendered by JavaScript here -->
+        </div>
+        <div class="pagination">
+          <button id="prevPage">Previous</button>
+          <span id="pageNumber">1</span>
+          <button id="nextPage">Next</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2025 ElectroShop. All rights reserved.</p>
+      <p><a href="contact.html">Contact Us</a> | <a href="about.html">About</a></p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
